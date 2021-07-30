@@ -448,7 +448,9 @@ by followed users
 
 ## Comment
 
-### Add Comments to an Article : `POST /api/articles/{slug}/comments`
+### Add Comments to an Article
+
+`POST /api/articles/{slug}/comments`
 
 `authentication`
 
