@@ -104,7 +104,7 @@ Content-Type: application/json; charset=utf-8
 
 `Authentication`
 
-현재 로그인된 유저의 정보를 업데이트한다다.
+현재 로그인된 유저의 정보를 업데이트한다.
 
 **Request body**:
 
